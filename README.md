@@ -111,7 +111,7 @@ The 27 MB trained model file is not stored in the repository. Running the notebo
 
 ```bash
 pip install pytest
-pytest -q                      # 11 tests: recompute WAPE, RMSLE, bias and business impact
+pytest -q                      # 12 tests: metrics, business impact, forecast files, notebook
 python scripts/build_site.py   # builds docs/index.html (the live demo)
 ```
 
