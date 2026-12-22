@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2300876b%27/%3E%3Cpath d=%27M12 18h7l6 22h22l5-15H22%27 fill=%27none%27 stroke=%27%23fff%27 stroke-width=%275%27 stroke-linejoin=%27round%27/%3E%3Ccircle cx=%2729%27 cy=%2748%27 r=%274%27 fill=%27%23f2c230%27/%3E%3Ccircle cx=%2744%27 cy=%2748%27 r=%274%27 fill=%27%23f2c230%27/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Demand Desk: forecasting 1,782 supermarket shelves | Ishmam Ahmed</title>
 <meta name="description" content="Interactive demo of a 16-day retail demand forecast for Corporación Favorita: LightGBM vs classical baselines, backtested, explained and turned into inventory terms.">
@@ -433,7 +433,7 @@ function select(key){ current=key; document.querySelectorAll(".product,.store,.a
       b.setAttribute("aria-label",`${title(n)}: ${pct(f.share)} of units, LightGBM WAPE ${pct(w)}`);
       const short=n.replace("LIQUOR,WINE,BEER","LIQUOR").replace("SCHOOL AND OFFICE SUPPLIES","SCHOOL").replace("PLAYERS AND ELECTRONICS","ELECTRONICS").replace("HOME AND KITCHEN","KITCHEN").replace("HOME APPLIANCES","APPLIANCES").replace("PREPARED FOODS","PREPARED").replace("PERSONAL CARE","PERSONAL").replace("LAWN AND GARDEN","GARDEN").replace("BREAD/BAKERY","BAKERY");
       b.innerHTML=`<span class="band"></span>${f.perishable?'<span class="fresh"></span>':''}<span class="lbl">${short}</span>`;
-      b.addEventListener("mousemove",ev=>showTip(`<b>${title(n)}</b>${f.perishable?" · perishable":""}<br>${pct(f.share)} of all units<br>WAPE LightGBM ${pct(w)}<br>WAPE seasonal naive ${pct(f.wape["Seasonal naive"])}`,ev));
+      b.addEventListener("mousemove",ev=>showTip(`<b>${title(n)}</b>${f.perishable?" · perishable":""}<br>${pct(f.share)} of units in the backtest<br>WAPE LightGBM ${pct(w)}<br>WAPE seasonal naive ${pct(f.wape["Seasonal naive"])}`,ev));
       b.addEventListener("mouseleave",hideTip);
       b.addEventListener("click",()=>{ select("F:"+n); $("#explorer").scrollIntoView({behavior:"smooth",block:"start"}); });
       row.appendChild(b);
@@ -446,7 +446,7 @@ function select(key){ current=key; document.querySelectorAll(".product,.store,.a
     const b=document.createElement("button"); b.className="store"; b.dataset.key="S:"+s.store;
     b.setAttribute("aria-label",`Store ${s.store}: LightGBM WAPE ${pct(s.wape["LightGBM"])}`);
     b.innerHTML=`<svg viewBox="0 0 44 40" aria-hidden="true"><rect x="5" y="14" width="34" height="24" rx="2" fill="${c}"/><path d="M3 9h38l-2 7H5z" fill="#fffdf8" stroke="#1c2721" stroke-width="1.4"/><path d="M9 9v7M17 9v7M25 9v7M33 9v7" stroke="#d9481f" stroke-width="3"/><rect x="18" y="25" width="8" height="13" fill="#fffdf8" opacity=".85"/><rect x="3" y="5" width="38" height="4" rx="1" fill="#1c2721"/></svg><span>${s.store}</span>`;
-    b.addEventListener("mousemove",ev=>showTip(`<b>Store ${s.store}</b><br>${pct(s.share)} of all units<br>WAPE LightGBM ${pct(s.wape["LightGBM"])}<br>WAPE seasonal naive ${pct(s.wape["Seasonal naive"])}`,ev));
+    b.addEventListener("mousemove",ev=>showTip(`<b>Store ${s.store}</b><br>${pct(s.share)} of units in the backtest<br>WAPE LightGBM ${pct(s.wape["LightGBM"])}<br>WAPE seasonal naive ${pct(s.wape["Seasonal naive"])}`,ev));
     b.addEventListener("mouseleave",hideTip);
     b.addEventListener("click",()=>{ select("S:"+s.store); $("#explorer").scrollIntoView({behavior:"smooth",block:"start"}); });
     sh.appendChild(b);
@@ -590,7 +590,7 @@ $("#ratio").addEventListener("input",drawCost);
     ["+"+pct(E.payday_window_uplift,1),"around paydays (1st, 15th, month end)","public-sector paydays","green"],
     [E.median_promo_lift_all_series.toFixed(1)+"×","units on promotion days (median series)","association, not causal","white"],
     ["+"+pct(H.Additional,0),"on 'additional' national holidays","vs normal weeks, median",""],
-    [pct(E.top3_families_share["GROCERY I"],0),"of all units are Grocery I","top 3 families = "+pct(Object.values(E.top3_families_share).reduce((a,b)=>a+b,0),0),"white"],
+    [pct(E.top3_families_share["GROCERY I"],0),"of all 2013–17 units are Grocery I","top 3 families = "+pct(Object.values(E.top3_families_share).reduce((a,b)=>a+b,0),0),"white"],
     [E.sales_growth_first_to_last_full_year.toFixed(2)+"×","sales growth "+E.growth_years,"why recent levels matter most","green"]];
   $("#talkers").innerHTML=t.map(d=>`<div class="talker ${d[3]}"><div class="big">${d[0]}</div><div class="txt">${d[1]}</div><div class="note">${d[2]}</div></div>`).join("");
 })();
