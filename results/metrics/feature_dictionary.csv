@@ -1,0 +1,58 @@
+feature,group,available
+mean_3d,Recent sales level & trend,computed from data up to the forecast origin
+mean_7d,Recent sales level & trend,computed from data up to the forecast origin
+mean_14d,Recent sales level & trend,computed from data up to the forecast origin
+mean_28d,Recent sales level & trend,computed from data up to the forecast origin
+mean_56d,Recent sales level & trend,computed from data up to the forecast origin
+mean_112d,Recent sales level & trend,computed from data up to the forecast origin
+mean_224d,Recent sales level & trend,computed from data up to the forecast origin
+std_7d,Recent sales level & trend,computed from data up to the forecast origin
+std_28d,Recent sales level & trend,computed from data up to the forecast origin
+last_day,Recent sales level & trend,computed from data up to the forecast origin
+ewm_7d,Recent sales level & trend,computed from data up to the forecast origin
+ewm_28d,Recent sales level & trend,computed from data up to the forecast origin
+zero_share_28d,Recent sales level & trend,computed from data up to the forecast origin
+zero_share_112d,Recent sales level & trend,computed from data up to the forecast origin
+days_since_sale,Recent sales level & trend,computed from data up to the forecast origin
+series_age,Recent sales level & trend,computed from data up to the forecast origin
+trend_7v28,Recent sales level & trend,computed from data up to the forecast origin
+trend_28v112,Recent sales level & trend,computed from data up to the forecast origin
+promo_mean_28d,Promotions,computed from data up to the forecast origin
+store_mean_28d,Store & family context,computed from data up to the forecast origin
+store_trend,Store & family context,computed from data up to the forecast origin
+family_mean_28d,Store & family context,computed from data up to the forecast origin
+family_trend,Store & family context,computed from data up to the forecast origin
+transactions_28d,Store & family context,computed from data up to the forecast origin
+oil_price,Oil (macro),computed from data up to the forecast origin
+oil_change_28d,Oil (macro),computed from data up to the forecast origin
+store_nbr,Store & family context,known in advance for the target day (calendar / promotion plan / store attributes)
+family,Store & family context,known in advance for the target day (calendar / promotion plan / store attributes)
+store_type,Store & family context,known in advance for the target day (calendar / promotion plan / store attributes)
+store_cluster,Store & family context,known in advance for the target day (calendar / promotion plan / store attributes)
+city,Store & family context,known in advance for the target day (calendar / promotion plan / store attributes)
+state,Store & family context,known in advance for the target day (calendar / promotion plan / store attributes)
+horizon,Forecast horizon,known in advance for the target day (calendar / promotion plan / store attributes)
+dow,Weekly pattern,known in advance for the target day (calendar / promotion plan / store attributes)
+day_of_month,"Calendar, paydays & holidays",known in advance for the target day (calendar / promotion plan / store attributes)
+month,"Calendar, paydays & holidays",known in advance for the target day (calendar / promotion plan / store attributes)
+is_payday,"Calendar, paydays & holidays",known in advance for the target day (calendar / promotion plan / store attributes)
+days_since_payday,"Calendar, paydays & holidays",known in advance for the target day (calendar / promotion plan / store attributes)
+national_holiday,"Calendar, paydays & holidays",known in advance for the target day (calendar / promotion plan / store attributes)
+day_before_national_holiday,"Calendar, paydays & holidays",known in advance for the target day (calendar / promotion plan / store attributes)
+day_after_national_holiday,"Calendar, paydays & holidays",known in advance for the target day (calendar / promotion plan / store attributes)
+national_event,"Calendar, paydays & holidays",known in advance for the target day (calendar / promotion plan / store attributes)
+work_day,"Calendar, paydays & holidays",known in advance for the target day (calendar / promotion plan / store attributes)
+regional_holiday,"Calendar, paydays & holidays",known in advance for the target day (calendar / promotion plan / store attributes)
+local_holiday,"Calendar, paydays & holidays",known in advance for the target day (calendar / promotion plan / store attributes)
+xmas_window,"Calendar, paydays & holidays",known in advance for the target day (calendar / promotion plan / store attributes)
+quake_period,"Calendar, paydays & holidays",known in advance for the target day (calendar / promotion plan / store attributes)
+promo_target_day,Promotions,known in advance for the target day (calendar / promotion plan / store attributes)
+promo_next16d,Promotions,known in advance for the target day (calendar / promotion plan / store attributes)
+dow_mean_4w,Weekly pattern,computed from data up to the forecast origin
+dow_mean_12w,Weekly pattern,computed from data up to the forecast origin
+dow_mean_52w,Weekly pattern,computed from data up to the forecast origin
+dow_profile,Weekly pattern,computed from data up to the forecast origin
+last_year_same_day,Last-year seasonality,computed from data up to the forecast origin
+last_year_week_mean,Last-year seasonality,computed from data up to the forecast origin
+promo_vs_recent,Promotions,known in advance for the target day (calendar / promotion plan / store attributes)
+last_year_change,Last-year seasonality,computed from data up to the forecast origin

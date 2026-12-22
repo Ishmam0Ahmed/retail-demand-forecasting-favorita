@@ -1,0 +1,30 @@
+{
+  "sales_growth_first_to_last_full_year": 2.0556657314300537,
+  "growth_years": "2013-2016",
+  "weekend_vs_weekday_uplift": 0.383260386042495,
+  "payday_window_uplift": 0.08942166635455395,
+  "median_promo_lift_all_series": 1.2959678173065186,
+  "holiday_median_uplift_by_type": {
+    "Work Day": -0.04055258631706238,
+    "Event": 0.03322035074234009,
+    "Holiday": 0.0822829008102417,
+    "Transfer": 0.2255845069885254,
+    "Bridge": 0.22737610340118408,
+    "Additional": 0.3378283977508545
+  },
+  "top3_families_share": {
+    "GROCERY I": 0.3199034631252289,
+    "BEVERAGES": 0.2020728439092636,
+    "PRODUCE": 0.11428795009851456
+  },
+  "weekly_corr_oil_sales": -0.7712859017550815,
+  "readable_findings": [
+    "Total sales grew 2.06x between 2013-2016.",
+    "Weekends (Sat-Sun) sell +38% vs Monday-Thursday.",
+    "Days around paydays (1st, 2nd, 15th, 16th, month end) sell +8.9% vs other days.",
+    "A series sells a median 1.3x more on promotion days (association, not causal).",
+    "National holidays/events vs normal weeks (median): Additional +34%, Bridge +23%, Transfer +23%, Holiday +8%, Event +3%, Work Day -4%.",
+    "Top 3 families = GROCERY I 32%, BEVERAGES 20%, PRODUCE 11% of all sales.",
+    "Weekly sales vs oil price correlation: -0.77 (both trend over time; not causal)."
+  ]
+}

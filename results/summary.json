@@ -1,0 +1,268 @@
+{
+  "project": "retail-demand-forecasting-favorita",
+  "run_finished_utc": "2026-12-22 07:07:34",
+  "runtime_minutes": 41.6,
+  "step_seconds": {
+    "setup": 7.5,
+    "load_data": 3.6,
+    "quality_checks": 1.6,
+    "reshape": 1.5,
+    "eda": 3.3,
+    "validation_design": 0.3,
+    "features": 0.2,
+    "leakage_test": 0.7,
+    "baselines": 343.9,
+    "lightgbm_backtest": 1224.7,
+    "evaluation": 3.5,
+    "explainability": 77.8,
+    "business_impact": 0.6,
+    "final_model": 827.6,
+    "export": 0.7
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "lightgbm": "4.6.0",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.10.0",
+    "joblib": "1.6.0",
+    "in_kaggle": true,
+    "cpus": 4,
+    "fast_dev_run": false
+  },
+  "data": {
+    "source": "already attached under /kaggle/input",
+    "train_rows": 3000888,
+    "test_rows": 28512,
+    "series": 1782,
+    "stores": 54,
+    "families": 33,
+    "train_range": [
+      "2013-01-01",
+      "2017-08-15"
+    ],
+    "test_range": [
+      "2017-08-16",
+      "2017-08-31"
+    ]
+  },
+  "validation": {
+    "type": "rolling-origin backtest",
+    "folds": 3,
+    "horizon_days": 16,
+    "fold_windows": [
+      "2017-07-31 -> 2017-08-15",
+      "2017-07-15 -> 2017-07-30",
+      "2017-06-29 -> 2017-07-14"
+    ],
+    "leakage_test_passed": true
+  },
+  "eda_findings": {
+    "sales_growth_first_to_last_full_year": 2.0556657314300537,
+    "growth_years": "2013-2016",
+    "weekend_vs_weekday_uplift": 0.383260386042495,
+    "payday_window_uplift": 0.08942166635455395,
+    "median_promo_lift_all_series": 1.2959678173065186,
+    "holiday_median_uplift_by_type": {
+      "Work Day": -0.04055258631706238,
+      "Event": 0.03322035074234009,
+      "Holiday": 0.0822829008102417,
+      "Transfer": 0.2255845069885254,
+      "Bridge": 0.22737610340118408,
+      "Additional": 0.3378283977508545
+    },
+    "top3_families_share": {
+      "GROCERY I": 0.3199034631252289,
+      "BEVERAGES": 0.2020728439092636,
+      "PRODUCE": 0.11428795009851456
+    },
+    "weekly_corr_oil_sales": -0.7712859017550815,
+    "readable_findings": [
+      "Total sales grew 2.06x between 2013-2016.",
+      "Weekends (Sat-Sun) sell +38% vs Monday-Thursday.",
+      "Days around paydays (1st, 2nd, 15th, 16th, month end) sell +8.9% vs other days.",
+      "A series sells a median 1.3x more on promotion days (association, not causal).",
+      "National holidays/events vs normal weeks (median): Additional +34%, Bridge +23%, Transfer +23%, Holiday +8%, Event +3%, Work Day -4%.",
+      "Top 3 families = GROCERY I 32%, BEVERAGES 20%, PRODUCE 11% of all sales.",
+      "Weekly sales vs oil price correlation: -0.77 (both trend over time; not causal)."
+    ]
+  },
+  "backtest_pooled": {
+    "Seasonal naive": {
+      "RMSLE": 0.5538606700222323,
+      "WAPE": 0.16924921064645318,
+      "Bias": -0.031455260194656706,
+      "MAE": 80.88465493744371
+    },
+    "Weekday average": {
+      "RMSLE": 0.4684303292869284,
+      "WAPE": 0.14825817426998267,
+      "Bias": 0.006028201327282636,
+      "MAE": 70.8529819529427
+    },
+    "ETS (Holt-Winters)": {
+      "RMSLE": 0.4298203429589546,
+      "WAPE": 0.16607381173769348,
+      "Bias": -0.034470143721258686,
+      "MAE": 79.36712322168118
+    },
+    "LightGBM": {
+      "RMSLE": 0.38823030560862865,
+      "WAPE": 0.11875692007718995,
+      "Bias": -0.00898013904435018,
+      "MAE": 56.75425288654595
+    }
+  },
+  "fold1_most_recent_16_days": {
+    "Seasonal naive": {
+      "RMSLE": 0.6170404161336513,
+      "WAPE": 0.20665064328016533,
+      "Bias": 0.0040985924601905305,
+      "MAE": 96.53539104383401
+    },
+    "Weekday average": {
+      "RMSLE": 0.5311304057249475,
+      "WAPE": 0.1759892214867091,
+      "Bias": 0.006334953756574675,
+      "MAE": 82.21212402753758
+    },
+    "ETS (Holt-Winters)": {
+      "RMSLE": 0.48071676202514674,
+      "WAPE": 0.1772908458096063,
+      "Bias": -0.01044010080995619,
+      "MAE": 82.82016865303963
+    },
+    "LightGBM": {
+      "RMSLE": 0.40451401366296186,
+      "WAPE": 0.13738457674864174,
+      "Bias": 0.027476139766572566,
+      "MAE": 64.17823641536522
+    }
+  },
+  "headline": {
+    "wape_lightgbm": 0.11875692007718995,
+    "wape_seasonal_naive": 0.16924921064645318,
+    "rmsle_lightgbm": 0.38823030560862865,
+    "rmsle_seasonal_naive": 0.5538606700222323,
+    "best_classical_baseline": "Weekday average",
+    "wape_best_classical": 0.14825817426998267,
+    "rmsle_best_classical": 0.4684303292869284,
+    "wape_reduction_vs_naive": 0.29833102545297663,
+    "rmsle_reduction_vs_naive": 0.29904698668521656,
+    "wape_reduction_vs_best_classical": 0.19898568384546567,
+    "mismatch_units_saved_per_cycle": 688006.0232751966,
+    "mismatch_reduction": 0.29833102545297663,
+    "excess_stock_units_saved_per_cycle": 190880.4403409058,
+    "excess_stock_reduction": 0.20332655626095697,
+    "lost_sales_units_saved_per_cycle": 497125.582934291,
+    "lost_sales_reduction": 0.36355648388787154,
+    "perishable_mismatch_units_saved_per_cycle": 110278.84120652283,
+    "perishable_mismatch_reduction": 0.20204247034754297,
+    "perishable_excess_units_saved_per_cycle": -6042.854491516628,
+    "perishable_excess_reduction": -0.02488885264982099,
+    "perishable_lost_units_saved_per_cycle": 116321.69569803946,
+    "perishable_lost_reduction": 0.38386643250787666,
+    "mismatch_units_saved_per_year_rough": 15695137.405965421,
+    "sentence": "Forecast error (WAPE) down 30% vs seasonal naive (16.9% -> 11.9%). Stocking to forecast, that is about 688k fewer mismatched units per 16-day cycle (20% less excess stock, 36% fewer lost sales). Perishables: 20% less total mismatch (38% fewer shortfalls, 2% more excess stock)."
+  },
+  "business_impact_notes": [
+    "Trade-off for perishables: LightGBM over-forecasts a little more often than the naive rule but cuts total mismatch. If waste costs more than a lost sale, forecast a lower quantile for these families (LightGBM objective='quantile') instead of the mean."
+  ],
+  "top_features_mean_abs_shap": {
+    "mean_7d": 0.9556,
+    "ewm_7d": 0.4615,
+    "mean_14d": 0.3108,
+    "dow_mean_4w": 0.2986,
+    "dow_mean_12w": 0.1784,
+    "mean_28d": 0.0908,
+    "promo_next16d": 0.0765,
+    "dow_mean_52w": 0.0729,
+    "mean_3d": 0.0682,
+    "promo_target_day": 0.058
+  },
+  "feature_group_share": {
+    "Recent sales level & trend": 0.659,
+    "Weekly pattern": 0.1939,
+    "Promotions": 0.063,
+    "Calendar, paydays & holidays": 0.0291,
+    "Store & family context": 0.028,
+    "Last-year seasonality": 0.0221,
+    "Oil (macro)": 0.0031,
+    "Forecast horizon": 0.0018
+  },
+  "lightgbm_training": [
+    {
+      "label": "Fold 1",
+      "origin": "2017-07-30",
+      "train_rows": 2965248,
+      "train_origins": 104,
+      "first_train_origin": "2015-07-19",
+      "best_iteration": 243,
+      "refit_rounds": 267,
+      "inner_valid_rmsle": 0.3849,
+      "early_stop_fit_sec": 149.3,
+      "refit_sec": 140.3
+    },
+    {
+      "label": "Fold 2",
+      "origin": "2017-07-14",
+      "train_rows": 2965248,
+      "train_origins": 104,
+      "first_train_origin": "2015-07-03",
+      "best_iteration": 603,
+      "refit_rounds": 663,
+      "inner_valid_rmsle": 0.3678,
+      "early_stop_fit_sec": 287.8,
+      "refit_sec": 267.9
+    },
+    {
+      "label": "Fold 3",
+      "origin": "2017-06-28",
+      "train_rows": 2965248,
+      "train_origins": 104,
+      "first_train_origin": "2015-06-17",
+      "best_iteration": 299,
+      "refit_rounds": 329,
+      "inner_valid_rmsle": 0.38,
+      "early_stop_fit_sec": 183.6,
+      "refit_sec": 158.5
+    },
+    {
+      "label": "Final model",
+      "origin": "2017-08-15",
+      "train_rows": 2965248,
+      "train_origins": 104,
+      "first_train_origin": "2015-08-04",
+      "best_iteration": 1031,
+      "refit_rounds": 1134,
+      "inner_valid_rmsle": 0.3976,
+      "early_stop_fit_sec": 406.1,
+      "refit_sec": 407.0
+    }
+  ],
+  "final_forecast_total_units": 12935839.089202981,
+  "resume_bullets": [
+    "Built a 16-day demand forecast for 1,782 store x product-family series (54 stores, 33 families, 3.0M rows) with a global LightGBM model and leakage-tested rolling-origin backtesting.",
+    "Cut forecast error (WAPE) by 30% vs a seasonal-naive baseline and 20% vs the best classical model (Weekday average); RMSLE 0.388 vs 0.554.",
+    "Translated accuracy into inventory terms: stocking to forecast means about 688k fewer mismatched units per 16-day cycle vs the naive baseline (20% less excess stock, 36% fewer lost sales)."
+  ],
+  "warnings": [],
+  "figures": [
+    "01_total_daily_sales.png",
+    "02_weekly_and_payday_pattern.png",
+    "03_promotion_lift_by_family.png",
+    "04_holiday_effect.png",
+    "05_family_sales_share.png",
+    "06_oil_price_and_sales.png",
+    "07_validation_design.png",
+    "08_backtest_scores.png",
+    "09_error_by_horizon.png",
+    "10_error_by_family.png",
+    "11_backtest_actual_vs_forecast_total.png",
+    "12_example_series_fold1.png",
+    "13_feature_importance_shap.png",
+    "14_business_impact.png",
+    "15_final_forecast.png"
+  ]
+}

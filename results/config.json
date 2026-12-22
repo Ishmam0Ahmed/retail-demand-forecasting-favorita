@@ -1,0 +1,39 @@
+{
+  "project": "retail-demand-forecasting-favorita",
+  "competition": "store-sales-time-series-forecasting",
+  "horizon_days": 16,
+  "n_backtest_folds": 3,
+  "n_train_origins": 104,
+  "ets_history_days": 364,
+  "max_boost_rounds": 3000,
+  "early_stopping_rounds": 100,
+  "refit_round_multiplier": 1.1,
+  "seed": 42,
+  "n_jobs": 4,
+  "kagglehub_timeout_sec": 900,
+  "lgb_params": {
+    "objective": "regression",
+    "learning_rate": 0.05,
+    "num_leaves": 255,
+    "min_data_in_leaf": 100,
+    "feature_fraction": 0.8,
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "lambda_l2": 1.0,
+    "max_bin": 255,
+    "verbose": -1,
+    "seed": 42,
+    "num_threads": 4
+  },
+  "perishable_families": [
+    "BREAD/BAKERY",
+    "DAIRY",
+    "DELI",
+    "EGGS",
+    "MEATS",
+    "POULTRY",
+    "PREPARED FOODS",
+    "PRODUCE",
+    "SEAFOOD"
+  ]
+}

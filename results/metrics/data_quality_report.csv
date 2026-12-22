@@ -1,0 +1,15 @@
+check,value,status
+train rows,"3,000,888",OK
+train date range,"2013-01-01 -> 2017-08-15 (1,688 days)",OK
+stores x families = series,"54 x 33 = 1,782",OK
+"duplicate (date, store, family) keys",0,OK
+missing sales values,0,OK
+negative sales values,0,OK
+calendar days missing from train,"2013-12-25, 2014-12-25, 2015-12-25, 2016-12-25",NOTE: stores closed on Dec 25 -> filled with 0
+test date range,2017-08-16 -> 2017-08-31,OK
+test starts the day after train ends,True,OK
+test rows = series x horizon,"28,512 = 1,782 x 16",OK
+oil price missing days,43,NOTE: forward-filled (weekends/holidays)
+stores opening after the start,"#20 (2015-02-13), #21 (2015-07-24), #22 (2015-10-09), #29 (2015-03-20), #36 (2013-05-09), #42 (2015-08-21), #52 (2017-04-20), #53 (2014-05-29)",NOTE: zeros before opening are real (no store yet)
+series with zero sales in the whole history,53,NOTE: store never sells that family -> forecast ~0
+transactions file ends,2017-08-15,OK

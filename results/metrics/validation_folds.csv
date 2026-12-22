@@ -1,0 +1,5 @@
+fold,origin (last known day),weekday,forecast window,training origins,earliest training origin
+Fold 1,2017-07-30,Sunday,2017-07-31 -> 2017-08-15,104,2015-07-19
+Fold 2,2017-07-14,Friday,2017-07-15 -> 2017-07-30,104,2015-07-03
+Fold 3,2017-06-28,Wednesday,2017-06-29 -> 2017-07-14,104,2015-06-17
+Final (Kaggle test),2017-08-15,Tuesday,2017-08-16 -> 2017-08-31,104,2015-08-04

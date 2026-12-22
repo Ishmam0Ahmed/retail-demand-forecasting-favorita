@@ -1,0 +1,136 @@
+date,type,description,uplift
+2013-01-12,Work Day,Recupero puente primer dia del ano,-0.09447521
+2013-02-11,Holiday,Carnaval,-0.14077175
+2013-02-12,Holiday,Carnaval,0.05161488
+2013-04-29,Holiday,Viernes Santo,-0.06953907
+2013-05-01,Holiday,Dia del Trabajo,0.56009865
+2013-05-11,Additional,Dia de la Madre-1,0.07457137
+2013-05-12,Event,Dia de la Madre,-0.25327408
+2013-05-24,Holiday,Batalla de Pichincha,0.189551
+2013-08-10,Holiday,Primer Grito de Independencia,-0.06640458
+2013-10-11,Transfer,Traslado Independencia de Guayaquil,0.17093384
+2013-11-02,Holiday,Dia de Difuntos,0.08854544
+2013-11-03,Holiday,Independencia de Cuenca,0.071296215
+2013-12-21,Additional,Navidad-4,0.057464957
+2013-12-22,Additional,Navidad-3,-0.009840071
+2013-12-23,Additional,Navidad-2,0.51432204
+2013-12-24,Additional,Navidad-1,0.3378284
+2013-12-26,Additional,Navidad+1,-0.020604134
+2013-12-31,Additional,Primer dia del ano-1,0.04257989
+2014-03-03,Holiday,Carnaval,0.19851911
+2014-03-04,Holiday,Carnaval,0.67356193
+2014-04-18,Holiday,Viernes Santo,-0.0861457
+2014-05-01,Holiday,Dia del Trabajo,0.5438795
+2014-05-10,Additional,Dia de la Madre-1,0.0554837
+2014-05-11,Event,Dia de la Madre,-0.24931002
+2014-05-24,Holiday,Batalla de Pichincha,-0.08691335
+2014-06-12,Event,Inauguracion Mundial de futbol Brasil,-0.13852173
+2014-06-15,Event,Mundial de futbol Brasil: Ecuador-Suiza,-0.35203618
+2014-06-20,Event,Mundial de futbol Brasil: Ecuador-Honduras,-0.12774944
+2014-06-25,Event,Mundial de futbol Brasil: Ecuador-Francia,-0.27942067
+2014-06-28,Event,Mundial de futbol Brasil: Octavos de Final,-0.17886859
+2014-06-29,Event,Mundial de futbol Brasil: Octavos de Final,-0.22687155
+2014-06-30,Event,Mundial de futbol Brasil: Octavos de Final,-0.18194062
+2014-07-01,Event,Mundial de futbol Brasil: Octavos de Final,0.6092082
+2014-07-04,Event,Mundial de futbol Brasil: Cuartos de Final,0.25381696
+2014-07-05,Event,Mundial de futbol Brasil: Cuartos de Final,0.3034265
+2014-07-08,Event,Mundial de futbol Brasil: Semifinales,0.25531065
+2014-07-09,Event,Mundial de futbol Brasil: Semifinales,0.0953424
+2014-07-12,Event,Mundial de futbol Brasil: Tercer y cuarto lugar,0.22664094
+2014-07-13,Event,Mundial de futbol Brasil: Final,0.002494812
+2014-08-10,Holiday,Primer Grito de Independencia,-0.2720564
+2014-10-10,Transfer,Traslado Independencia de Guayaquil,0.23787189
+2014-11-02,Holiday,Dia de Difuntos,-0.24142933
+2014-11-03,Holiday,Independencia de Cuenca,0.59325266
+2014-11-28,Event,Black Friday,-0.089784265
+2014-12-01,Event,Cyber Monday,0.17344248
+2014-12-20,Work Day,Recupero Puente Navidad,0.23326516
+2014-12-21,Additional,Navidad-4,0.2495861
+2014-12-22,Additional,Navidad-3,0.5945715
+2014-12-23,Additional,Navidad-2,0.72791314
+2014-12-24,Additional,Navidad-1,0.64337647
+2014-12-26,Bridge,Puente Navidad,0.57823336
+2014-12-26,Additional,Navidad+1,0.57823336
+2014-12-31,Additional,Primer dia del ano-1,0.5107362
+2015-01-02,Bridge,Puente Primer dia del ano,0.2273761
+2015-01-10,Work Day,Recupero Puente Primer dia del ano,-0.1531353
+2015-02-16,Holiday,Carnaval,-0.11210096
+2015-02-17,Holiday,Carnaval,0.13172174
+2015-04-03,Holiday,Viernes Santo,0.13654625
+2015-05-01,Holiday,Dia del Trabajo,0.42049587
+2015-05-09,Additional,Dia de la Madre-1,-0.0026099682
+2015-05-10,Event,Dia de la Madre,-0.30313385
+2015-05-24,Holiday,Batalla de Pichincha,-0.14171654
+2015-08-10,Holiday,Primer Grito de Independencia,0.0989728
+2015-10-09,Holiday,Independencia de Guayaquil,0.28950477
+2015-11-02,Holiday,Dia de Difuntos,0.072466135
+2015-11-03,Holiday,Independencia de Cuenca,0.57732797
+2015-11-27,Event,Black Friday,-0.08787167
+2015-11-30,Event,Cyber Monday,0.011446714
+2015-12-21,Additional,Navidad-4,0.36759305
+2015-12-22,Additional,Navidad-3,0.5361074
+2015-12-23,Additional,Navidad-2,0.4988048
+2015-12-24,Additional,Navidad-1,0.7074375
+2015-12-26,Additional,Navidad+1,-0.022792935
+2015-12-31,Additional,Primer dia del ano-1,0.51873505
+2016-02-08,Holiday,Carnaval,-0.13037056
+2016-02-09,Holiday,Carnaval,0.07602036
+2016-03-25,Holiday,Viernes Santo,-0.10427415
+2016-04-16,Event,Terremoto Manabi,-0.08624679
+2016-04-17,Event,Terremoto Manabi+1,0.25963783
+2016-04-18,Event,Terremoto Manabi+2,0.9144608
+2016-04-19,Event,Terremoto Manabi+3,0.75452185
+2016-04-20,Event,Terremoto Manabi+4,0.53368056
+2016-04-21,Event,Terremoto Manabi+5,0.6717768
+2016-04-22,Event,Terremoto Manabi+6,0.16772473
+2016-04-23,Event,Terremoto Manabi+7,0.07886565
+2016-04-24,Event,Terremoto Manabi+8,0.0042722225
+2016-04-25,Event,Terremoto Manabi+9,-0.034312427
+2016-04-26,Event,Terremoto Manabi+10,0.07870424
+2016-04-27,Event,Terremoto Manabi+11,-0.010288119
+2016-04-28,Event,Terremoto Manabi+12,-0.06499261
+2016-04-29,Event,Terremoto Manabi+13,-0.034395695
+2016-04-30,Event,Terremoto Manabi+14,0.121813774
+2016-05-01,Holiday,Dia del Trabajo,0.19083798
+2016-05-01,Event,Terremoto Manabi+15,0.19083798
+2016-05-02,Event,Terremoto Manabi+16,0.33971286
+2016-05-03,Event,Terremoto Manabi+17,0.0941937
+2016-05-04,Event,Terremoto Manabi+18,0.12878644
+2016-05-05,Event,Terremoto Manabi+19,0.08744037
+2016-05-06,Event,Terremoto Manabi+20,0.08552849
+2016-05-07,Additional,Dia de la Madre-1,0.16849244
+2016-05-07,Event,Terremoto Manabi+21,0.16849244
+2016-05-08,Event,Terremoto Manabi+22,-0.20368868
+2016-05-08,Event,Dia de la Madre,-0.20368868
+2016-05-09,Event,Terremoto Manabi+23,0.08596432
+2016-05-10,Event,Terremoto Manabi+24,-0.024754465
+2016-05-11,Event,Terremoto Manabi+25,0.042437077
+2016-05-12,Event,Terremoto Manabi+26,0.025518179
+2016-05-13,Event,Terremoto Manabi+27,-0.03123957
+2016-05-14,Event,Terremoto Manabi+28,0.040922523
+2016-05-15,Event,Terremoto Manabi+29,0.054062605
+2016-05-16,Event,Terremoto Manabi+30,0.045312643
+2016-05-27,Transfer,Traslado Batalla de Pichincha,0.2302717
+2016-08-12,Transfer,Traslado Primer Grito de Independencia,0.08127546
+2016-10-09,Holiday,Independencia de Guayaquil,0.028164744
+2016-11-02,Holiday,Dia de Difuntos,0.32793653
+2016-11-03,Holiday,Independencia de Cuenca,0.2933315
+2016-11-04,Bridge,Puente Dia de Difuntos,0.18316793
+2016-11-12,Work Day,Recupero Puente Dia de Difuntos,0.013370037
+2016-11-25,Event,Black Friday,-0.04547012
+2016-11-28,Event,Cyber Monday,-0.0890674
+2016-12-21,Additional,Navidad-4,0.40768123
+2016-12-22,Additional,Navidad-3,0.5750822
+2016-12-23,Additional,Navidad-2,0.48466647
+2016-12-24,Additional,Navidad-1,0.21038914
+2016-12-26,Additional,Navidad+1,0.19495213
+2016-12-31,Additional,Primer dia del ano-1,0.06627381
+2017-01-02,Transfer,Traslado Primer dia del ano,0.66833663
+2017-02-27,Holiday,Carnaval,-0.037724674
+2017-02-28,Holiday,Carnaval,0.31161904
+2017-04-14,Holiday,Viernes Santo,-0.071496904
+2017-05-01,Holiday,Dia del Trabajo,0.669726
+2017-05-13,Additional,Dia de la Madre-1,0.10060322
+2017-05-14,Event,Dia de la Madre,-0.23512858
+2017-05-26,Transfer,Traslado Batalla de Pichincha,0.2255845
+2017-08-11,Transfer,Traslado Primer Grito de Independencia,0.0294981
